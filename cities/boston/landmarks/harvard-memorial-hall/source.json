@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "boston/harvard-memorial-hall",
+  "license": "MIT",
+  "origin": "survey",
+  "checked": "2026-12-24",
+  "description": "The connected Memorial Hall complex at 45 Quincy Street, Cambridge. The model follows the tower as restored in 1999, without the former clock. Surveyed roof returns give a crest about 64 metres above local ground. The top of the spindles, dormers, buttresses, masonry bands, slate patterns, light wells and lit panes are estimates. The circular window uses original radial tracery without copying any artwork.",
+  "sources": [
+    {
+      "kind": "data",
+      "dataset": "mass-buildings",
+      "record": "MassGIS Cambridge structures_poly_49. Active STRUCT_ID 231699_902901, survey tile boston/3/-8_4, zero-based building 17.",
+      "use": "Position, angle, outline and footprint of the connected complex. Archived rows and GOOGLE ORTHO excluded. Credit to MassGIS (Bureau of Geographic Information), Commonwealth of Massachusetts EOTSS.",
+      "url": "https://www.mass.gov/info-details/massgis-data-building-structures-2-d",
+      "terms": "MassGIS-Open",
+      "termsUrl": "https://www.mass.gov/info-details/learn-about-massgis-data"
+    },
+    {
+      "kind": "data",
+      "dataset": "usgs-lidar",
+      "record": "MA_CentralEastern_1_2021, EPT levels 0 through 9. Within 55 m along and 40 m across the main ridge about the survey anchor. Ground and roof classes in that window, excluding withheld returns.",
+      "use": "Ground level, planes, ridges and tower setbacks above the entrance and theatre. Data available from U.S. Geological Survey, National Geospatial Program.",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/MA_CentralEastern_1_2021/ept.json",
+      "terms": "US-Public-Domain",
+      "termsUrl": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map"
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://www.mass.gov/info-details/massgis-data-2023-aerial-imagery",
+      "use": "MassGIS spring 2023 vertical aerial, orthos2023, level 19 rows 193884\u2013193886 and columns 158574\u2013158576. Viewed north up. Long pitched roof, paired entrance turrets, flat rear service ranges and pale top inside a polygonal east end. No tracing or sampling."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://massgis.maps.arcgis.com/home/item.html?id=6c7009c789354573a42af7251fb768a4",
+      "use": "MassGIS orthophoto service. Roof connections and relation to trees and adjacent blocks."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://websites.harvard.edu/memhall/home-2/buildings/",
+      "use": "Harvard University, Memorial Hall. Names and arrangement of spaces, twin portal turrets and steep roofline. The clock visible in the historical view is absent today."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://websites.harvard.edu/memhall/home-2/buildings/memorial-hall-tower/",
+      "use": "Harvard University, Memorial Hall Tower. Restored clockless 1878 design, elaborate cresting, four tall pinnacles, dormers and striped slate."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://news.harvard.edu/gazette/story/2014/09/vertical-harvard/",
+      "use": "Harvard Gazette, Vertical Harvard. Oblique view of the pierced upper crown above the striped roof."
+    },
+    {
+      "kind": "reference",
+      "terms": "reference-only",
+      "url": "https://chaddavis.photography/harvard-university-memorial-hall/",
+      "use": "Chad Davis Photography, exterior at the south transept. Patterns of russet and pale slate, warm brick, pointed arcades and circular window. Visual reference only."
+    }
+  ]
+}
